@@ -1,0 +1,29 @@
+# The Joinery Method
+
+**Human-AI Symbiosis for Software & Game Development.**
+*AI mills the parts. Humans fit the Code Joinery. AI stress-tests in a read-only lab.*
+
+Most developers don't reject AI coding because of speed—they reject **agency displacement**, **comprehension debt**, and **review fatigue** from auditing massive walls of opaque generated code.
+
+**The Joinery Method** is an open-source, single-file drop-in methodology (`JOINERY.md` / `AGENTS.md`) that flips the default AI labor split so engineers keep architectural ownership, flow, and craft pride while still capturing high AI leverage.
+
+---
+
+### The 3-Step Joinery Loop
+
+| Phase | Owner | What Happens |
+| :--- | :--- | :--- |
+| **1. Mill the Parts** | AI | Generates bounded schemas, typed interfaces, scaffolding, fixtures, and test harnesses behind thin, swappable seams. |
+| **2. Fit the Code Joinery** | Human | Writes core business logic, state transitions, invariants, and architectural wiring—verified by 15-second runnable **Snap-Checks**. |
+| **3. Break/Fix Lab** | AI (Read-Only) | Runs adversarial, edge-case, and security QA and reports concrete failing repros + root causes—never silently rewriting your code. |
+
+### Calibrated Autonomy Modes
+Tune AI leverage per module based on risk and familiarity:
+- **`L1: Guided`** — Typed stubs + wiring briefs for maximum learning and control.
+- **`L2: Modular`** *(Default)* — Isolated AI utilities + human-assembled core **Code Joinery**.
+- **`L3: Sovereign`** — Human writes freely; AI stays out of source files and runs read-only Break/Fix QA.
+
+### Get Started
+Drop [`JOINERY.md`](https://github.com/joinery-method/joinery) into any repository root or LLM coding context window (Claude Code, Cursor / Grok Build, Codex, Gemini CLI, GitHub Copilot, or Windsurf / Devin) to bootstrap a session immediately.
+
+**[Explore the `joinery` Dev Kit →](https://github.com/joinery-method/joinery)**
