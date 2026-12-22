@@ -27,3 +27,11 @@ Tune AI leverage per module based on risk and familiarity:
 Drop [`JOINERY.md`](https://github.com/joinery-method/joinery) into any repository root or LLM coding context window (Claude Code, Cursor / Grok Build, Codex, Gemini CLI, GitHub Copilot, or Windsurf / Devin) to bootstrap a session immediately.
 
 **[Explore the `joinery` Dev Kit →](https://github.com/joinery-method/joinery)**
+## A Living Methodology
+
+The Joinery Method is intentionally built to evolve in the open. AI tooling, models, and team workflows are moving fast, and no single ruleset gets every edge case right on the first draft. We're committed to refining the core loop, adapters, and guardrails iteratively based on what actually holds up in day-to-day production codebases.
+
+If you've tried `JOINERY.md` on a real project—whether something clicked immediately, felt too rigid, or broke in an unexpected way—we'd genuinely like to hear about it:
+
+- **Share feedback, field notes, or workflow ideas:** [Join the Discussions](https://github.com/orgs/joinery-method/discussions)
+- **Flag an edge case or propose a concrete refinement:** [Open an Issue or PR](https://github.com/joinery-method/joinery/issues)
