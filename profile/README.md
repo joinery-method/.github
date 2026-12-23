@@ -35,3 +35,5 @@ If you've tried `JOINERY.md` on a real project—whether something clicked immed
 
 - **Share feedback, field notes, or workflow ideas:** [Join the Discussions](https://github.com/orgs/joinery-method/discussions)
 - **Flag an edge case or propose a concrete refinement:** [Open an Issue or PR](https://github.com/joinery-method/joinery/issues)
+
+If The Joinery Method helps your workflow, you can optionally support ongoing maintenance on [Ko-fi](https://ko-fi.com/<your-kofi-handle>).
